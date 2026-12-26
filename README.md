@@ -7,6 +7,23 @@ I'm a software developer passionate about building reliable, scalable, and effic
 I specialize in backend development, REST API design, database management, and software quality assurance.
 
 ---
+### 💼 Professional Experience
+
+**Software Development & QA — Lucerum**
+
+Contributed to software development and quality assurance activities across multiple projects.
+
+**Areas of Experience:**
+- Backend development using PHP and Laravel.
+- REST API architecture and integration.
+- PostgreSQL database management.
+- AWS S3 and CloudFront integration.
+- Real-time communication using WebSockets.
+- Software testing and QA automation.
+- Mobile application testing and security analysis.
+- Development workflow and troubleshooting.
+
+---
 
 ### 🚀 About Me
 
